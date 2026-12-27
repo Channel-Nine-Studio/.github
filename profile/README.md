@@ -4,7 +4,9 @@ We're a design and development studio based in Boston, with an office in London.
 
 ### AI disclosure generator
 
-Our first tool is coming soon. Answer a few questions about how you used AI, then copy a short note onto your site, into your newsletter or under an image.
+Answer a few questions about how you used AI, then copy a short note onto your site, into your newsletter or under an image.
+
+[Use the generator](https://channelninestudio.com/ai-disclosure-generator/) or [see the project](https://github.com/Channel-Nine-Studio/ai-disclosure-generator).
 
 ### Say hello
 
